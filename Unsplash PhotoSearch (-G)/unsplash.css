@@ -1,0 +1,13 @@
+.img{
+    min-width: 30%;
+    min-height: 200px;
+    background-size: 100% 100%;
+    display: grid;
+    position: absolute;
+    top: 200px;
+    left: 10px;
+}
+
+.grid-item {
+    width: 200px;
+}
