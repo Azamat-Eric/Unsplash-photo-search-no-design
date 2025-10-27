@@ -1,6 +1,6 @@
 function apiRequest(){
     document.querySelector("#grid").textContent = "";
-    const url = 'https://api.unsplash.com/search/photos?query='+input.value+'&per_page=30&client_id=SouHY7Uul-OxoMl3LL3c0NkxUtjIrKwf3tsGk1JaiVo';
+    const url = 'https://api.unsplash.com/search/photos?query='+input.value+'&per_page=30&client_id={YOUR CLIENT ID}';
     fetch(url)
     .then(response=>{
         if(!response.ok) throw Error(response.statusText);
@@ -26,3 +26,4 @@ function apiRequest(){
     })
     .catch(error =>alert(error));
 }
+
